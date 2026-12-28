@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.save
+*.save.*
+.env
+inventory.json
+scenarios.json
+audit_riport_*.md
+jogszabalyok/
+szakmai_anyagok/
